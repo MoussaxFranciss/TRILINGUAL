@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  @apply bg-slate-50 dark:bg-slate-950;
+  margin: 0;
+  font-family: Inter, Geist, system-ui, sans-serif;
+}
+
+* {
+  @apply selection:bg-brand-violet/60 selection:text-white;
+}
